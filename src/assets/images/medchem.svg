@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Small molecule bound in a protein pocket"><rect width="1280" height="720" fill="#181A1F"/>
+<path d="M180 120 C 420 20 900 40 1100 180 C 1220 280 1180 520 1020 620 C 780 740 360 700 200 560 C 80 440 60 220 180 120 Z" fill="#22252C" stroke="#2B2E36" stroke-width="3"/>
+<circle cx="242" cy="341" r="18" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="986" cy="279" r="10" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="560" cy="116" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="1058" cy="307" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="380" cy="588" r="18" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="260" cy="276" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="172" cy="394" r="18" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="289" cy="500" r="18" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="989" cy="546" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="229" cy="333" r="10" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="476" cy="568" r="18" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="330" cy="210" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="275" cy="222" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="979" cy="193" r="10" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="937" cy="539" r="18" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="966" cy="178" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="496" cy="140" r="10" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="220" cy="300" r="10" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="982" cy="185" r="18" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="1069" cy="317" r="18" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="242" cy="493" r="10" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="395" cy="177" r="10" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="956" cy="244" r="10" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="944" cy="542" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="1039" cy="371" r="14" fill="#4B5563" fill-opacity=".55"/>
+<circle cx="1028" cy="404" r="14" fill="#4B5563" fill-opacity=".55"/>
+<polygon points="541.0,371.0 470.0,412.0 399.0,371.0 399.0,289.0 470.0,248.0 541.0,289.0" fill="#7B1626" fill-opacity=".18" stroke="#D1D5DB" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="683.0,371.0 612.0,412.0 541.0,371.0 541.0,289.0 612.0,248.0 683.0,289.0" fill="#7B1626" fill-opacity=".18" stroke="#D1D5DB" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="612.0,494.0 541.0,535.0 470.0,494.0 470.0,412.0 541.0,371.0 612.0,412.0" fill="#7B1626" fill-opacity=".18" stroke="#D1D5DB" stroke-width="5" stroke-linejoin="round"/>
+<line x1="470" y1="248" x2="470" y2="163" stroke="#D1D5DB" stroke-width="5" stroke-linecap="round"/>
+<line x1="683" y1="289" x2="757" y2="246" stroke="#D1D5DB" stroke-width="5" stroke-linecap="round"/>
+<line x1="470" y1="494" x2="396" y2="536" stroke="#D1D5DB" stroke-width="5" stroke-linecap="round"/>
+<line x1="399" y1="289" x2="1020" y2="150" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 8" stroke-opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.6s" repeatCount="indefinite"/></line><circle cx="1020" cy="150" r="16" fill="#D1D5DB"/>
+<circle cx="399" cy="289" r="22" fill="#A3283A"/><text x="399" y="296" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#FFFFFF">N</text>
+<line x1="683" y1="371" x2="1050" y2="300" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 8" stroke-opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.6s" repeatCount="indefinite"/></line><circle cx="1050" cy="300" r="16" fill="#D1D5DB"/>
+<circle cx="683" cy="371" r="22" fill="#A3283A"/><text x="683" y="378" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#FFFFFF">O</text>
+<line x1="612" y1="412" x2="1080" y2="450" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 8" stroke-opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.6s" repeatCount="indefinite"/></line><circle cx="1080" cy="450" r="16" fill="#D1D5DB"/>
+<circle cx="612" cy="412" r="22" fill="#A3283A"/><text x="612" y="419" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#FFFFFF">N</text>
+<line x1="470" y1="163" x2="1110" y2="600" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 8" stroke-opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.6s" repeatCount="indefinite"/></line><circle cx="1110" cy="600" r="16" fill="#D1D5DB"/>
+<circle cx="470" cy="163" r="22" fill="#A3283A"/><text x="470" y="170" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#FFFFFF">O</text>
+<line x1="757" y1="246" x2="1140" y2="750" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 8" stroke-opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.6s" repeatCount="indefinite"/></line><circle cx="1140" cy="750" r="16" fill="#D1D5DB"/>
+<circle cx="757" cy="246" r="22" fill="#A3283A"/><text x="757" y="253" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#FFFFFF">N</text>
+<line x1="396" y1="536" x2="1170" y2="900" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 8" stroke-opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.6s" repeatCount="indefinite"/></line><circle cx="1170" cy="900" r="16" fill="#D1D5DB"/>
+<circle cx="396" cy="536" r="22" fill="#A3283A"/><text x="396" y="544" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#FFFFFF">O</text>
+</svg>
