@@ -20,10 +20,6 @@ export function Navbar() {
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-8 px-6 py-3">
         <a href="#top" className="flex shrink-0 items-center gap-3" aria-label="GCBN home">
           <Logo />
-          <span className="leading-none">
-            <span className="block font-display text-lg font-bold tracking-tight text-[#181A1F]">GCBN</span>
-            <span className="hidden font-mono text-[9px] uppercase tracking-[0.2em] text-[#6B7280] sm:block">Computational Biosciences</span>
-          </span>
         </a>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-6 text-sm font-medium text-[#4B5563] lg:flex">
