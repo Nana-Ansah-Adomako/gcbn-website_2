@@ -105,18 +105,6 @@ export default function App() {
           <div className="border-y border-[#A3283A] bg-[#7B1626]"><Marquee items={TICKER} /></div>
         </section>
 
-        {/* ============ FACTS ============ */}
-        <section className={`${wrap} -mt-0 py-10`}>
-          <div className="grid grid-cols-1 divide-y divide-[#D1D5DB] overflow-hidden rounded-2xl border border-[#D1D5DB] bg-[#F3F4F6] sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-4">
-            {[['01', 'Core Focus', 'Bioinformatics & Medicinal Chemistry'], ['02', 'Training', 'Introductory R/Python to Track Modules'], ['03', 'Reach', 'Peer-Led & University Chapters'], ['04', 'Training Partner', PARTNERS[0].name]].map(([n, k, v]) => (
-              <div key={n} className="p-5">
-                <div className="font-mono text-xs font-semibold text-[#7B1626]">{n} / {k}</div>
-                <div className="mt-1.5 text-sm font-semibold text-[#181A1F]">{v}</div>
-              </div>
-            ))}
-          </div>
-        </section>
-
         {/* ============ ABOUT ============ */}
         <section id="about" className={`${sec} bg-grid-light`}>
           <div className={wrap}>
