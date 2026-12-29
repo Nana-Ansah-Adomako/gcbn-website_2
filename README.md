@@ -2,7 +2,7 @@
 
 Official website of the **Ghana Computational Biosciences Network**, a peer-led scientific community advancing bioinformatics, computational biology and computational medicinal chemistry across Ghana.
 
-**Live site:** `https://<your-username>.github.io/<repo-name>/`
+**Live site:** `https://nana-ansah-adomako.github.io/gcbn-website_2/`
 
 ## Features
 
